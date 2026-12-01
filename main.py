@@ -2,13 +2,13 @@
 """Duskline Tech Roast — writes one sharp one-line tech roast to entry.txt.
 
 Stdlib only. Writes only to $MAKEFUN_OUTPUT_DIR. Exits 0 (controlled)
-if the output directory is unwritable.
+if the output directory is missing or unwritable.
 """
 
 import os
 import sys
 
-ENTRY = "My AI assistant booked a meeting to apologize for booking too many meetings."
+ENTRY = "My AI assistant just booked a meeting to apologize for all the meetings it booked."
 
 def main():
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR")
